@@ -1,0 +1,23 @@
+.klf__page {
+  display: flex;
+  flex-direction: column;
+  padding: 0 2rem 0;
+  margin: 0 auto;
+}
+.klf__page__title {
+  font-family: 'Poiret One', cursive;
+  margin-bottom: 0;
+  text-align: right;
+}
+.klf__article {
+}
+.klf__article__title {
+  border-bottom: 1px solid;
+  font-size: 0.95rem;
+  padding-left: 0.3rem;
+}
+.klf__article__title h2 {
+  margin-bottom: 0;
+}
+
+

@@ -1,0 +1,73 @@
+.klf__carousel__modal {
+  background: #fff;
+  box-shadow: 3px 3px 7px #00000066;
+  color: var(--dark-fore-back);
+  display: flex;
+  left: 50%;
+  max-height: 80vh;
+  padding-bottom: 5rem;
+  position: fixed;
+  top: 10vh;
+  transform: translateX(-50%);
+  /*width: 80vw;*/
+  z-index: 1;
+}
+.klf__carousel__modal__overlay {
+  background: #3333;
+  position: fixed;
+  width: 100vw;
+  height: 100vh;
+  top: 0;
+  left: 0;
+}
+
+.klf__carousel__modal figure{
+  max-height: calc(80vh - 100px);
+  margin: 0 auto;
+  padding-top: 1rem;
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+.klf__carousel__modal figcaption{
+  padding-top: 1rem;
+  text-align: center;
+}
+.klf__carousel__modal figure img,
+.klf__carousel__modal figure video {
+  max-height: calc(100% - 1.5rem);
+  max-width: 100%;
+  display: block;
+  margin: 0 auto;
+}
+.klf__carousel__modal figure video {
+  background: black;
+  width: 100%;
+}
+.klf__carousel__modal figure video[poster] {
+  object-fit: contain;
+}
+.klf__carousel__close-button {
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+}
+
+.klf__carousel__slide {
+  border: 0;
+  padding: 0.4rem;
+  line-height: 1;
+  margin: 0;
+  border-radius: 0;
+  box-shadow: 3px 3px 7px #00000033;
+}
+.klf__carousel__slide img{
+  height: 20rem;
+}
+@media (max-width: 764px) {
+  .klf__carousel__slide > img{
+    height: 10.7rem;
+    max-width: 17rem;
+  }
+}

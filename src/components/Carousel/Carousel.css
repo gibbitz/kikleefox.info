@@ -1,0 +1,14 @@
+.klf__carousel {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  margin: 0 auto;
+  padding: 0;
+  justify-content: space-evenly;
+  max-width: 70vw;
+  margin-bottom: 3rem;
+  min-width: 18rem;
+}
+.klf__carousel__slot {
+  padding: 2rem 0 0;
+}
